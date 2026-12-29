@@ -1,0 +1,19 @@
+﻿# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+logs/
+appsettings.Development.json
+appsettings.Production.json
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SeguiPOS_API/SeguiPOS_API.csproj" />
+  <Project Path="SeguiPOS_Application/SeguiPOS_Application.csproj" />
+  <Project Path="SeguiPOS_Domain/SeguiPOS_Domain.csproj" />
+  <Project Path="SeguiPOS_Infrastructure/SeguiPOS_Infrastructure.csproj" />
+</Solution>
