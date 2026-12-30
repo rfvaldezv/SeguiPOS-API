@@ -26,7 +26,9 @@ public class SeguiPOSContext : DbContext
             entity.Property(e => e.Activo).HasColumnName("activo");
             entity.Property(e => e.PermiteAbrirCajon).HasColumnName("permite_abrir_cajon");
             entity.Property(e => e.CveXref).HasColumnName("cve_xref").HasMaxLength(254);
-            entity.Property(e => e.FechaCreacion).HasColumnName("fecha_creacion");
+	    entity.Property(e => e.FechaCreacion)
+	        .HasColumnName("fecha_creacion")
+	        .HasDefaultValueSql("GETDATE()");
             entity.Property(e => e.UsuarioCreacion).HasColumnName("usuario_creacion").HasMaxLength(20);
             entity.Property(e => e.FechaModificacion).HasColumnName("fecha_modificacion");
             entity.Property(e => e.UsuarioModificacion).HasColumnName("usuario_modificacion").HasMaxLength(20);

@@ -93,8 +93,10 @@ namespace SeguiPOS_Infrastructure.Migrations
                         .HasColumnName("cve_xref");
 
                     b.Property<DateTime>("FechaCreacion")
+                        .ValueGeneratedOnAdd()
                         .HasColumnType("datetime2")
-                        .HasColumnName("fecha_creacion");
+                        .HasColumnName("fecha_creacion")
+                        .HasDefaultValueSql("GETDATE()");
 
                     b.Property<DateTime?>("FechaModificacion")
                         .HasColumnType("datetime2")
